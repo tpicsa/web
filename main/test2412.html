@@ -1,0 +1,71 @@
+<div id="mobileSidebar" is="xml-shell" as="sidebar">
+
+    <!-- 1. Primary Google-Style Navigation -->
+    <a is="xml-link" as="menu" active href="/">
+        <div is="xml-fetch" as="icon" src="/svgs/home.svg" ui="wd:20px; ht:20px" icon-style="fill:currentColor"></div>
+        <span>Home</span>
+    </a>
+
+    <a is="xml-link" as="menu" href="/search/history">
+        <div is="xml-fetch" as="icon" src="/svgs/history.svg" ui="wd:20px; ht:20px" icon-style="fill:currentColor"></div>
+        <span>Search history</span>
+    </a>
+
+    <a is="xml-link" as="menu" href="/favorites">
+        <div is="xml-fetch" as="icon" src="/svgs/bookmark.svg" ui="wd:20px; ht:20px" icon-style="fill:currentColor"></div>
+        <span>Your Favorites</span>
+    </a>
+
+    <div is="xml-view" as="border" ui="mg:8px 0px"></div>
+
+    <!-- 2. Tpicsa Apps & Learning Modules (Replaces Google Apps Launcher on Mobile) -->
+    <p is="xml-text" scale="us" ui="pd:6px 16px 2px 16px; fw:500; color:#5f6368; mb:2px">Tpicsa Apps</p>
+
+    <a is="xml-link" as="menu" href="/exams">
+        <div is="xml-fetch" as="icon" src="/svgs/exams.svg" ui="wd:20px; ht:20px" icon-style="fill:#1a73e8"></div>
+        <span>All-MP Mock Tests</span>
+    </a>
+
+    <a is="xml-link" as="menu" href="/study">
+        <div is="xml-fetch" as="icon" src="/svgs/notes.svg" ui="wd:20px; ht:20px" icon-style="fill:#188038"></div>
+        <span>Bilingual Study Notes</span>
+    </a>
+
+    <a is="xml-link" as="menu" href="/news">
+        <div is="xml-fetch" as="icon" src="/svgs/news.svg" ui="wd:20px; ht:20px" icon-style="fill:#d93025"></div>
+        <span>Current Affairs &amp; News</span>
+    </a>
+
+    <a is="xml-link" as="menu" href="/results">
+        <div is="xml-fetch" as="icon" src="/svgs/analytics.svg" ui="wd:20px; ht:20px" icon-style="fill:#f9ab00"></div>
+        <span>Results &amp; Cutoffs</span>
+    </a>
+
+    <div is="xml-view" as="border" ui="mg:8px 0px"></div>
+
+    <!-- 3. Google Mobile Utility & Language Switcher Section -->
+    <a is="xml-link" as="menu" href="/settings">
+        <div is="xml-fetch" as="icon" src="/svgs/settings.svg" ui="wd:20px; ht:20px" icon-style="fill:currentColor"></div>
+        <span>Settings</span>
+    </a>
+
+    <a is="xml-link" as="menu" href="?lang=hi">
+        <div is="xml-fetch" as="icon" src="/svgs/language.svg" ui="wd:20px; ht:20px" icon-style="fill:currentColor"></div>
+        <span>हिन्दी में देखें (Hindi)</span>
+    </a>
+
+    <a is="xml-link" as="menu" href="/help">
+        <div is="xml-fetch" as="icon" src="/svgs/help.svg" ui="wd:20px; ht:20px" icon-style="fill:currentColor"></div>
+        <span>Help &amp; Feedback</span>
+    </a>
+
+    <!-- 4. Compact Google Mobile Footer Links -->
+    <div is="xml-flex" as="wrap" gap="12px" ui="pd:14px 16px 8px 16px; mt:auto; fs:12px; color:#5f6368">
+        <a is="xml-link" href="/privacy" ui="color:#5f6368; fs:12px">Privacy</a>
+        <span>·</span>
+        <a is="xml-link" href="/terms" ui="color:#5f6368; fs:12px">Terms</a>
+        <span>·</span>
+        <a is="xml-link" href="/about" ui="color:#5f6368; fs:12px">About Tpicsa</a>
+    </div>
+
+</div>
